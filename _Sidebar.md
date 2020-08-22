@@ -1,5 +1,5 @@
 <div align="left">
-<h2><img align="left" height="25" src="https://github.com/AdamWagner/stackline/blob/master/assets/stackline-logo.png" alt="Icon">Documentation</h2>
+<h2><img align="left" height="25" src="https://github.com/AdamWagner/stackline/blob/master/assets/stackline-logo.png" alt="Icon"></h2>
 </div>
 
 <details open>
@@ -47,7 +47,8 @@
   - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog#v0101)
   - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog#v0100)
 - Developer diary
-  - [`hs.window.filter` refactor notes](https://github.com/AdamWagner/stackline/wiki/%60hs.window.filter%60-refactor-dev-notes)
+  - [Query via HS refactor notes](https://github.com/AdamWagner/stackline/wiki/%60hs.window.filter%60-refactor-dev-notes)
+  - [Inspiration](https://github.com/AdamWagner/stackline/wiki/Inspiration)
 
 </details>
 
