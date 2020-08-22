@@ -1,4 +1,4 @@
-# Install stackline dependencies
+## Dependencies
 
 1. https://github.com/koekeishiya/yabai ([install guide](http://https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)))
 2. https://github.com/Hammerspoon/hammerspoon ([getting started guide](https://www.hammerspoon.org/go/))
@@ -21,4 +21,3 @@ cmd + ctrl - down  : yabai -m window south --stack $(yabai -m query --windows --
 cmd + ctrl - up    : yabai -m window north --stack $(yabai -m query --windows --window | jq -r '.id')
 cmd + ctrl - right : yabai -m window east --stack $(yabai -m query --windows --window | jq -r '.id')
 ```
-
