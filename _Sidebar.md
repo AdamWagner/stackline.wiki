@@ -34,7 +34,6 @@
 <summary><b>Contributing</b></summary>
 
 - [Working with lua](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua)
-- [Dev diary](https://github.com/AdamWagner/stackline/wiki/Dev-diary)
 - [How to submit a PR](https://github.com/AdamWagner/stackline/wiki/How-to-submit-a-PR)
 
 </details>
@@ -46,7 +45,7 @@
   - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog#v0150)
   - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog#v0101)
   - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog#v0100)
-- Developer diary
+- [Dev diary](https://github.com/AdamWagner/stackline/wiki/Dev-diary)
   - [Query via HS refactor notes](https://github.com/AdamWagner/stackline/wiki/%60hs.window.filter%60-refactor-dev-notes)
   - [Inspiration](https://github.com/AdamWagner/stackline/wiki/Inspiration)
 
