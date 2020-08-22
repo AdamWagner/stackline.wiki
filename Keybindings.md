@@ -1,3 +1,7 @@
+Currently, the only externally available stackline action is the ability to toggle between indicator _icons_ and indicator _pills/blobs_. This section will be updated as features are added.
+
+### Toggle indicator icons
+
 If you use `shkd`, you can bind a key combo to toggle icons `~/.skhdrc` file using the hammerspoon cli we installed earlier.
 
 ```sh
