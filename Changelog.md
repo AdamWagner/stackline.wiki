@@ -1,5 +1,3 @@
-# Changelog
-
 ## On deck
 
 - #22: Multi-monitor support
