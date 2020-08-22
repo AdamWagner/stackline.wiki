@@ -10,7 +10,7 @@ Probably the best source of inspo, esp. the module.cache = {…} implementation.
 
 [window_set.lua](https://github.com/macrael/panes/blob/master/Panes.spoon/window_set.lua)
 
-Seems similar to what I'm doing, but it didn't run w/ SpoonInstall so I haven't used it yet
+Seems similar to what stackline is doing, but it didn't run w/ SpoonInstall so I haven't used it yet
 
 See how they manage window indicators:
 
@@ -29,5 +29,5 @@ See how they manage window indicators:
 - [quickPreview.lua](https://github.com/asmagill/hammerspoon-config-take2/blob/master/utils/_actions/_off/quickPreview.lua): Uses metatables to do canvas stuff. I don't really get it.
 - [.hammerspoon/bar](https://github.com/goweiwen/dotfiles/tree/master/hammerspoon/.hammerspoon/bar):Status bar. Not *that* useful, for my purposes.
 - [dashboard.lua](https://github.com/hollandan/hammerspoon/blob/master/dashboard.lua): This looks a little too simple, which might mean it's worth a second look later
-- [colorboard.lua](https://github.com/CommandPost/CommandPost/blob/develop/src/plugins/finalcutpro/touchbar/widgets/colorboard.lua): CommandPost Colorboard The opposite of above, this is *complicated*!  Lots of state management, but not sure how applicable it is for me.
+- [colorboard.lua](https://github.com/CommandPost/CommandPost/blob/develop/src/plugins/finalcutpro/touchbar/widgets/colorboard.lua): CommandPost Colorboard The opposite of above, this is *complicated*!  Lots of state management, but not sure how applicable it is for stackline.
 - [statuslets.lua](https://github.com/cmsj/hammerspoon-config/blob/master/statuslets.lua): statuslets
