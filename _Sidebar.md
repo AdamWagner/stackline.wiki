@@ -41,7 +41,7 @@
 <details open>
 <summary><b>Changelog & dev diary</b></summary>
 
-- Changelog
+- [Changelog](https://github.com/AdamWagner/stackline/wiki/Changelog#v0150)
   - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog#v0150)
   - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog#v0101)
   - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog#v0100)
