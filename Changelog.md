@@ -1,8 +1,4 @@
 # Changelog
-/Users/adamwagner/Programming/Projects/stackline/README.md
-/Users/adamwagner/Programming/Projects/stackline/dev-notes/refactor-notes-2020-08-09.md
-/Users/adamwagner/Programming/Projects/stackline/dev-notes/general-dev-notes.md
-
 
 ## On deck
 
@@ -19,7 +15,6 @@
 
 ---
 
-
 ## v0.1.50
 
 `0.1.50` is the newest version of stackline. It addresses a number of serious issues and includes several small improvements. The result is significantly more stable & performant. In fact, if you primarily work on a single monitor, I'm no longer hesitant to suggest that you try it out ;-)
@@ -32,6 +27,7 @@
 - #18: Reduced impact on `yabai` performance by:
     - debouncing `yabai -m query` invocations
     - only querying on space or layout changes rather than on every window focus event
+- Stack indicators are always positioned on the side of the window that's closest to the edge of the screen. This allows for tight `window_gaps`, — even with `showIcons` enabled. 
 - Centralized settings in `config.lua` lay groundwork for users to easily initialize with custom settings from `init.lua`
 
 ### Fixes
@@ -45,6 +41,7 @@
 
 - Enable any window to easily call stack methods by storing a reference to the parent stack directly on the window instance. This allowed `redrawOtherAppWindows()` to reside in the window class rather than the stack class.
 - Consolidated utils files into `utils.lua` and pruned unused functions (#1)
+- Magic numbers are less entangled in the implementation details — and a few of them have even been abstracted into easy-to-change configuration settings. The new `config.lua` file isn't that exciting yet (it's mostly boilerplate), but the _next_ update will improve the configuration experience.
 
 
 ## v0.1.01
@@ -68,4 +65,7 @@
 
 - Semantic grouping 
 
-# v0.1.00
+## v0.1.00
+
+The initial proof of concept. Hammerspoon invokes `yabai -m query`, ingests the result as json, and renders indicators at the top-left corner of each stack.
+
