@@ -4,6 +4,6 @@
 - stackline keeps track of stacks as you move between spaces, resize windows, and add or remove stacks.
 - Control stackline via shell commands, or access the instance directly via Hammerspoon.
 
-![stackline setup 02](assets/stackline-icon-indicators.png)
+![stackline setup 02](https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png)
 
-![stackline setup 01](assets/stackline-setup-01@2x.png)
+![stackline setup 01](https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png)
