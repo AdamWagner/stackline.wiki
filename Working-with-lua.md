@@ -2,7 +2,9 @@
 
 Debugging utils for lua
 
-- https://github.com/renatomaia/loop-debugging
+[renatomaia/loop-debugging](https://github.com/renatomaia/loop-debugging)
+
+>LOOP classes of debugging utilities for Lua.
 
 
 ## Caching & queing
@@ -22,5 +24,3 @@ Debugging utils for lua
 [KurtLoeffler/Lua_CachePool](https://github.com/KurtLoeffler/Lua_CachePool)
 
 >A lua library for creating pools of cached objects.
-
-
