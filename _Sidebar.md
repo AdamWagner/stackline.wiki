@@ -43,9 +43,9 @@
 <summary><b>Changelog & dev diary</b></summary>
 
 - Changelog
-  - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog#v0.1.50)
-  - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog#v0.1.01)
-  - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog#v0.1.00)
+  - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog#v0150)
+  - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog#v0101)
+  - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog#v0100)
 - Developer diary
   - [`hs.window.filter` refactor notes](https://github.com/AdamWagner/stackline/wiki/%60hs.window.filter%60-refactor-dev-notes)
 
