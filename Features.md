@@ -1,8 +1,8 @@
-- 🚦 Window indicators show you which BSP leaves are stacks & how many windows each stack contains
-- 🔦 Toggle icons on to know exactly which apps are stacked where. Toggle icons off and get a slim minimalistic indicator that doesn't get in the way.
-- 🧘‍♂️️ Whichever mode you prefer, indicators always stay out of the way on the "outside" edge of the window (the edge nearest the edge of the screen)
-- 🧮 stackline keeps track of stacks as you move between spaces, resize windows, and add or remove stacks.
-- 🕹️ Control stackline via shell commands, or access the instance directly via Hammerspoon.
+- 🚦 **See your stacks**. Window indicators show you which BSP leaves are stacks & how many windows each stack contains
+- 🔦 **App icons**. Toggle icons on to know exactly which apps are stacked where. Toggle icons off and get a slim minimalistic indicator that doesn't get in the way.
+- 🧘‍♂️️ **Smart positioning**. Whichever mode you prefer, indicators always stay out of the way on the "outside" edge of the window (the edge nearest the edge of the screen)
+- 🧮 **Always in sync**. stackline keeps track of stacks as you move between spaces, resize windows, and add or remove stacks.
+- 🕹️ **Flexible control**. Control stackline via shell commands, or access the instance directly via Hammerspoon.
 
 ![stackline setup 02](https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png)
 
