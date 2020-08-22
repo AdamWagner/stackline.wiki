@@ -4,36 +4,46 @@
 
 <details open>
 <summary><b>Stackline overview</b></summary>
+
 - [What is stackline?](https://github.com/AdamWagner/stackline/wiki/What-is-stackline%3F)
 - [Features](https://github.com/AdamWagner/stackline/wiki/Features)
 - [Contributors](https://github.com/AdamWagner/stackline/wiki/Contributors)
+
 </details>
 
 <details open>
 <summary><b>Installation</b></summary>
+
 - [Installation overview](https://github.com/AdamWagner/stackline/wiki/Installation)
   - [Install dependencies](https://github.com/AdamWagner/stackline/wiki/Install-dependencies)
   - [Install stackline](https://github.com/AdamWagner/stackline/wiki/Install-stackline)
 - [Uninstall](https://github.com/AdamWagner/stackline/wiki/Uninstall)
+
 </details>
 
 <details open>
 <summary><b>Usage & configuration</b></summary>
+
 - [How it works](https://github.com/AdamWagner/stackline/wiki/How-it-works)
 - [Stackline settings](https://github.com/AdamWagner/stackline/wiki/Settings)
 - [Keybindings](https://github.com/AdamWagner/stackline/wiki/Keybindings)
+
 </details>
 
 <details open>
 <summary><b>Contributing</b></summary>
+
 - [Working with lua](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua)
 - [Dev diary](https://github.com/AdamWagner/stackline/wiki/Dev-diary)
 - [How to submit a PR](https://github.com/AdamWagner/stackline/wiki/How-to-submit-a-PR)
+
 </details>
 
 <details open>
 <summary><b>Changelog</b></summary>
+
 - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog)
 - [v0.1.01](https://github.com/AdamWagner/stackline/wiki/Changelog)
 - [v0.1.00](https://github.com/AdamWagner/stackline/wiki/Changelog)
+
 </details>
