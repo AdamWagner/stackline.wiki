@@ -40,7 +40,7 @@
 </details>
 
 <details open>
-<summary><b>Changelog & development diary</b></summary>
+<summary><b>Changelog & dev diary</b></summary>
 
 - Changelog
   - [v0.1.50](https://github.com/AdamWagner/stackline/wiki/Changelog#v0.1.50)
