@@ -12,7 +12,7 @@ Stacks are a recent addition (June 2020) to the (_excellent!_) macOS tiling wind
 
 Enter stackline, which adds non-obtrusive visual indicators to yabai'e 's stacking functionality.
 
-![stackline-demo](assets/stackline-demo.gif)
+![stackline-demo](https://user-images.githubusercontent.com/1683979/90967233-08f6bc00-e491-11ea-9b0a-d75f248ce4b1.gif)
 
 ## Help us get to v1.0.0!
 
