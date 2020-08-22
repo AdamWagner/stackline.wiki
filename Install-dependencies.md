@@ -4,7 +4,6 @@
 2. https://github.com/Hammerspoon/hammerspoon ([getting started guide](https://www.hammerspoon.org/go/))
 3. https://github.com/stedolan/jq (`brew install jq`)
 
-
 ---
 
 ### Configure `yabai` stacks
@@ -12,8 +11,9 @@
 You're free to bind yabai commands using your favorite key remapper tool ([skhd](https://github.com/koekeishiya/skhd), [Karabiner Elements](https://karabiner-elements.pqrs.org/), and even [Hammerspoon](https://www.hammerspoon.org/) are all viable options).
 
 
+That said, you're _probably_ using [skhd](https://github.com/koekeishiya/skhd). 
 
-That said, you're _probably_ using [skhd](https://github.com/koekeishiya/skhd). If so, now is a good time to map keys for navigating and manipulating yabai stacks.
+If so, now is a good time to map keys for navigating and manipulating yabai stacks:
 
 ```sh
 # Focus window up/down in stack
