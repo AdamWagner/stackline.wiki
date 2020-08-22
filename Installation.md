@@ -6,7 +6,7 @@ Installing stackline is a two-step process.
 2. [Install stackline](install_stackline.md)
 
 
-If you already have jq, yabai, Hammerspoon, and the Hammerspoon CLI installed, then you can skip reading the pages above and simply:"
+If you already have `jq`, `yabai`, `Hammerspoon`, and the `Hammerspoon CLI` installed, then you can skip reading the pages above and simply:"
 
 ```sh
 # Get the repo
