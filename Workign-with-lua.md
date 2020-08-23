@@ -1,6 +1,7 @@
-## `luarocks`: the package manager for the Lua programming language
+## install `luarocks`
 
-`luarocks` is the easiest way to install each of the lua development tools described below.
+
+`luarocks` is the package manager for the Lua programming language. It is the easiest way to install each of the lua development tools described below.
 
 ```sh
 brew install luarocks
