@@ -57,3 +57,8 @@ Clear any pre-existing status display canvases
         end
      end
 ```
+
+---
+
+**[Next: Changelog →](https://github.com/AdamWagner/stackline/wiki/Changelog)**
+

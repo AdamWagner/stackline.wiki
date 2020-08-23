@@ -67,3 +67,8 @@
 
 The initial proof of concept. Hammerspoon invokes `yabai -m query`, ingests the result as json, and renders indicators at the top-left corner of each stack.
 
+
+---
+
+**[Next: Dev diary →](https://github.com/AdamWagner/stackline/wiki/Dev-diary)**
+

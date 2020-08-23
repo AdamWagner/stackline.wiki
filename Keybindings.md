@@ -21,3 +21,8 @@ hs.hotkey.bind({'alt', 'ctrl'}, 't', function()
     stackline.manager:toggleIcons()
 end)
 ```
+
+---
+
+**[Next: Working with lua →](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua)**
+

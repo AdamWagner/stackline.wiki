@@ -27,3 +27,7 @@ cmd + ctrl - down  : yabai -m window south --stack $(yabai -m query --windows --
 cmd + ctrl - up    : yabai -m window north --stack $(yabai -m query --windows --window | jq -r '.id')
 cmd + ctrl - right : yabai -m window east --stack $(yabai -m query --windows --window | jq -r '.id')
 ```
+
+---
+
+**[Next: Install stackline →](https://github.com/AdamWagner/stackline/wiki/Install-stackline)**

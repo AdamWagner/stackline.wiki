@@ -20,3 +20,7 @@ local stackline = require "stackline.stackline.stackline"
 ```
 
 That's it! Easy!
+
+---
+
+**[Next: How it works →](https://github.com/AdamWagner/stackline/wiki/How-it-works)**

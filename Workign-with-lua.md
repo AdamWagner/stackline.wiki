@@ -156,3 +156,9 @@ Lua's stdlib is very thin, to say the least. Many common operations and patterns
 ### Functional utility belt
 
 [Yonaba/Moses](https://github.com/Yonaba/Moses) is clearly the leading functional utility library for lua. I chose _not_ to use `Moses` in stackline due to it's multi-file architecture. It's meant to be installed with `luarocks`, which increases installation complexity. Setting that aside, browsing the `Moses` sourcecode is generally instructive.
+
+---
+
+**[Next: Working with Hammerspoon →](https://github.com/AdamWagner/stackline/wiki/Working-with-Hammerspoon)**
+
+

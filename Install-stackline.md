@@ -43,3 +43,7 @@ Confirm that `hs` is now available:
 ❯ which hs
 /usr/local/bin/hs
 ```
+
+---
+
+**[Next: Uninstall →](https://github.com/AdamWagner/stackline/wiki/Uninstall)**

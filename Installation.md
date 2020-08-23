@@ -15,3 +15,7 @@ git clone https://github.com/AdamWagner/stackline.git ~/.hammerspoon/stackline
 # Make stackline run when hammerspoon launches
 echo 'local stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/init.lua
 ```
+
+---
+
+**[Next: Install dependencies →](https://github.com/AdamWagner/stackline/wiki/Install-dependencies)**

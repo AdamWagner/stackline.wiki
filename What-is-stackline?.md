@@ -41,7 +41,11 @@ Enter stackline, which adds non-obtrusive visual indicators to yabai'e 's stacki
 </table>
 
 
+
 ## Help us get to v1.0.0!
 
 Give a ⭐️ if you think (a more fully-featured version of) stackline would be useful!
 
+---
+
+**[Next: Contributors →](https://github.com/AdamWagner/stackline/wiki/Contributors)**
