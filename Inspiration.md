@@ -2,7 +2,7 @@
 
 [hhtwm/init.lua](https://github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
 
-Probably the best source of inspo, esp. the module.cache = {…} implementation.
+Probably the best source of inspo, esp. the module.cache = {…} implementation. Note that it uses `hs._asm.undocumented.spaces`, though, and we'd like to avoid adding another dependency.
 
 [megalithic/window.lua](https://github.com/megalithic/dotfiles/blob/master/hammerspoon/hammerspoon.symlink/ext/window.lua)
 
