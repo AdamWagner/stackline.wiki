@@ -8,13 +8,13 @@
   <tr>
     <td>Icon indicators…</td>
     <td>
-![stackline setup 02](https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png)
+<img src="https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png"/>
 </td>
   </tr>
   <tr>
     <td>…or minimal indicators</td>
     <td>
-![stackline setup 01](https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png)
+<img src="https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png"/>
 </td>
   </tr>
 </table>
