@@ -1,6 +1,6 @@
 ## Inspiration
 
-[hhtwm/init.lua](https//github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
+[hhtwm/init.lua](https://github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
 
 Probably the best source of inspo, esp. the module.cache = {…} implementation.
 
