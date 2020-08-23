@@ -46,4 +46,4 @@ Confirm that `hs` is now available:
 
 ---
 
-**[Next: Uninstall →](https://github.com/AdamWagner/stackline/wiki/Uninstall)**
+**[Next: Updating stackline →](https://github.com/AdamWagner/stackline/wiki/Updating-stackline)**
