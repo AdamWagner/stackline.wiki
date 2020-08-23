@@ -1,5 +1,5 @@
 <div align="center">
-<h2><img align="center" height="50" src="https://github.com/AdamWagner/stackline/blob/master/assets/stackline-logo.png" alt="Icon"></h2>
+<h2><img align="center" height="50" src="https://user-images.githubusercontent.com/1683979/90966915-1f9b1400-e48d-11ea-8cbb-0ceea6fcfc39.png" alt="Icon"></h2>
 </div>
 
 <details open>
