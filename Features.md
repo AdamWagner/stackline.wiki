@@ -5,6 +5,7 @@
 - 🕹️ **Flexible control**. Control stackline via shell commands, or access the instance directly via Hammerspoon.
 
 <table>
+<tbody>
   <tr>
     <td>Icon indicators…</td>
     <td>
@@ -17,6 +18,7 @@
 <img src="https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png"/>
 </td>
   </tr>
+</tbody>
 </table>
 
 
