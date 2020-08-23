@@ -6,7 +6,7 @@
 <summary><b>Stackline overview</b></summary>
 
 - [What is stackline?](https://github.com/AdamWagner/stackline/wiki/What-is-stackline%3F)
-- [Features](https://github.com/AdamWagner/stackline/wiki/Features)
+- [Features](https://github.com/AdamWagner/stackline/wiki/What-is-stackline%3F#features)
 - [Contributors](https://github.com/AdamWagner/stackline/wiki/Contributors)
 
 </details>
