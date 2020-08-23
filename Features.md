@@ -7,18 +7,16 @@
 <table>
 <tbody>
 <thead>
-<th>Icon indicators…</th>
-<th>…or minimal indicators</th>
+ <th>Icon indicators…</th>
+ <th>…or minimal indicators</th>
 </thead>
   <tr>
     <td>
-<img src="https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png"/>
-</td>
-  </tr>
-  <tr>
+       <img src="https://user-images.githubusercontent.com/1683979/90966909-1ad66000-e48d-11ea-9f64-7708a9e1d149.png"/>
+    </td>
     <td>
-<img src="https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png"/>
-</td>
+       <img src="https://user-images.githubusercontent.com/1683979/90966912-1dd15080-e48d-11ea-9890-3e10ea7ce397.png"/>
+    </td>
   </tr>
 </tbody>
 </table>
