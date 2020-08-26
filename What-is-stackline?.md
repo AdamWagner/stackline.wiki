@@ -6,20 +6,23 @@ A tabbed user interface consists of a collection of windows that occupy the same
 
 Tabbed interfaces provide visual indicators for each tab. The indicators are relatively small, so they can be visible at all times. Each indicator _identifies the contents of a window_ & _communicates its position relative to the active window_.
 
-A 'stack' provides a generalized subset of a tabbed UI: it enables multiple to windows to occupy the same screen space, and provides mechanisms to navigate its member windows. It also provides mechanisms to add & remove windows from the stack.
+A 'stack' is a generalized subset of a tabbed UI that enables multiple macOS windows to occupy the same screen space and behave as a single unit. A stack let's a user…
 
-Stacks are a recent addition (June 2020) to the (_excellent!_) macOS tiling window manager [koekeishiya/yabai,](https://github.com/koekeishiya/yabai,) and visualization UI is not yet in-the-box.
+- add & remove windows from a stack
+- navigate between stacked windows
+- _understand the contents of a stack at a glance_
 
-Enter stackline, which adds non-obtrusive visual indicators to yabai'e 's stacking functionality.
+Stacks are a recent addition (June 2020) to the (_excellent!_) macOS tiling window manager `[koekeishiya/yabai](https://github.com/koekeishiya/yabai)`. Currently, there is no visual indication of the active window, surrounding inactive windows, or even that a stack exists in the first place.
+
+Enter `stackline`, which adds simple, unobtrusive visual indicators to compliment `yabai`'s window stacking functionality.
 
 ![stackline-demo](https://user-images.githubusercontent.com/1683979/90967233-08f6bc00-e491-11ea-9b0a-d75f248ce4b1.gif)
-
 
 ## Features
 
 - 🚦 **See your stacks**. Window indicators show you which BSP leaves are stacks & how many windows each stack contains
 - 🔦 **App icons**. Toggle icons on to know exactly which apps are stacked where. Toggle icons off and get a slim minimalistic indicator that doesn't get in the way.
-- 🧘‍♂️️ **Smart positioning**. Whichever mode you prefer, indicators always stay out of the way on the "outside" edge of the window (the edge nearest the edge of the screen)
+- 🧘‍♂️️ **Smart positioning**. Whichever mode you prefer, indicators always stay out of the way on the outside edge of the window (nearest the screen edge). `stackline v0.1.55` has full support for multi-monitor setups, too.
 - 🧮 **Always in sync**. stackline keeps track of stacks as you move between spaces, resize windows, and add or remove stacks.
 - 🕹️ **Flexible control**. Control stackline via shell commands, or access the instance directly via Hammerspoon.
 
