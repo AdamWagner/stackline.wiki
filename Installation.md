@@ -13,7 +13,7 @@ If you already have `jq`, `yabai`, `Hammerspoon`, and the `Hammerspoon CLI` inst
 git clone https://github.com/AdamWagner/stackline.git ~/.hammerspoon/stackline
 
 # Make stackline run when hammerspoon launches
-echo 'local stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/init.lua
+echo 'stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/init.lua
 ```
 
 ---
