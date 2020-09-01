@@ -14,7 +14,7 @@ Alternatively, you can control stackline by accessing the instance directly via 
 For example, to bind a key combo to toggle icons, you could add the following to your `~/.hammerspoon/init.lua` file, _after_ requiring the stackline module & assigning a local variable `stackline`:
 
 ```lua
-local stackline = require "stackline.stackline.stackline" -- you should already have this line ;-)
+stackline = require "stackline.stackline.stackline" -- you should already have this line ;-)
 
 -- bind alt+ctrl+t to toggle stackline icons
 hs.hotkey.bind({'alt', 'ctrl'}, 't', function()
