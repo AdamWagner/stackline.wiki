@@ -12,6 +12,45 @@ An easier way to specify paths to binaries & scripts without mucking around in t
 
 ---
 
+## Initialize Stackline with custom config
+
+Let's assume that you think the icon indicators use up too much valuable screen real estate. This is an easy issue to fix! 
+
+Create a local variable in your `init.lua` to hold your customizations. I'll call mine `myStackline`, but you may name yours whatever you wish.
+
+
+```lua
+stackline = require "stackline.stackline.stackline"
+
+local myStackline = {
+    appearance = { 
+      showIcons = false, 
+    },
+    features = {
+        clickToFocus = false,
+        fzyFrameDetect = {
+            enabled = true,
+            fuzzFactor = 30
+        },
+    },
+}
+
+stackline:init(myStackline)
+```
+
+Values that you set in this table will override Stackline's default config. Note that this table must adhere to the config schema (which can be found in `stackline/configmanager.lua`). If invalid config options are passed, Stackline a macOS notification will let you know, and the details will be printed to the Hammerspoon console:
+
+```lua
+2020-10-10 12:19:14: 12:19:14 ERROR:sline.conf: Invalid stackline config:
+ {
+  appearance = {
+    myCoolSetting = "is not allowed."
+  }
+}
+```
+
+---
+
 ## Config validation & live-tweaking
 
 All config values can be edited while `stackline` is running (this should seem familiar from `yabai`).
@@ -29,7 +68,15 @@ echo ":appearance.radius:3` | hs -m stackline-config
 ```
 
 All config fields support  `get(key)`, `set(key, val)`, and `getOrSet(key, [val])`. 
+
 In addition, boolean fields support `toggle()`
+
+```sh
+hs -c "stackline.config:toggle('appearance.showIcons')"
+
+# to toggle with ipc port, prepend the settings path with 'toggle_'
+echo ":toggle_appearance.showIcons:3` | hs -m stackline-config
+```
 
 You can get and set nested config fields via a dot-separated path, like this: `features.fzyFrameDetection.enabled`
 
