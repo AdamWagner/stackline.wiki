@@ -28,13 +28,12 @@ stackline = require "stackline.stackline.stackline"
 
 local myStackline = {
     appearance = { 
-      showIcons = false, 
+      showIcons = false,       -- default is true
     },
     features = {
-        clickToFocus = false,
+        clickToFocus = false,  -- default is true
         fzyFrameDetect = {
-            enabled = true,
-            fuzzFactor = 30
+            fuzzFactor = 25    -- default is 30
         },
     },
 }
