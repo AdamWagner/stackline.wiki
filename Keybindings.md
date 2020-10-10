@@ -14,7 +14,7 @@ stackline = require "stackline.stackline.stackline" -- you should already have t
 
 -- bind alt+ctrl+t to toggle stackline icons
 hs.hotkey.bind({'alt', 'ctrl'}, 't', function()
-    stackline.manager:toggleIcons()
+    stackline.config:toggle('appearance.showIcons')
 end)
 ```
 
