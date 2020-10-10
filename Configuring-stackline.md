@@ -1,5 +1,3 @@
-# Configuring Stackline
-
 There are 3 configuration themes:
 
 **Appearance**
