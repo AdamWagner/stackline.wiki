@@ -1,4 +1,4 @@
-## install `luarocks`
+[[##.wiki|##]] install `luarocks`
 
 
 `luarocks` is the package manager for the Lua programming language. It is the easiest way to install each of the lua development tools described below.

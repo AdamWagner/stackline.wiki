@@ -1,4 +1,4 @@
-# Installing stackline
+[[#.wiki|#]] Installing stackline
 
 1. Clone the repo into ~/.hammerspoon/stackline
 2. Install the hammerspoon cli tool
@@ -8,9 +8,6 @@
 ```sh
 # Get the repo
 git clone https://github.com/AdamWagner/stackline.git ~/.hammerspoon/stackline
-
-# Make stackline run when hammerspoon launches
-echo 'stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/init.lua
 ```
 
 Now your `~/.hammerspoon` directory should look like this:
@@ -33,6 +30,22 @@ Now your `~/.hammerspoon` directory should look like this:
       ├── stackmanager.lua
       └── window.lua
 ```
+
+
+## Initialize stackline in your hammerspoon config file
+
+`hammerspoon`'s main config file lives at `~/.hammerspoon/init.lua`. This is where you'll initialize stackline.
+
+First, open `~/.hammerspoon/init.lua` in your favorite editor.
+
+```lua
+-- require the main stackline module and assign to global var 'stackline'
+stackline = require 'stackline.stackline.stackline'
+```
+
+
+
+
 
 
 ## 2. Install the hammerspoon cli tool
