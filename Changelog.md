@@ -1,7 +1,7 @@
 ## Up next
 
 Refactoring for testability & adding unit tests
-See https://github.com/AdamWagner/stackline/issues/26
+See [#26](https://github.com/AdamWagner/stackline/issues/26)
 
 ## v0.1.60
 
