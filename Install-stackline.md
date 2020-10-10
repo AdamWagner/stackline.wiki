@@ -48,7 +48,7 @@ stackline:init()
 
 That's all you should need to get a basic Stackline setup running.
 
-You can also [pass in a configuration table](https://github.com/AdamWagner/stackline/wiki/Configuring-stackline) [](https://gitto customize stackline features & behavior (completely optional).hub.com/AdamWagner/stackline/wiki/Configuring-stackline).
+You can also [pass in a configuration table](https://github.com/AdamWagner/stackline/wiki/Configuring-stackline) to customize stackline features & behavior (completely optional).
 
 ## 2. Install the hammerspoon cli tool
 
