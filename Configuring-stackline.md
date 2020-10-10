@@ -1,14 +1,18 @@
 There are 3 configuration themes:
 
 **Appearance**
+
 Customize indicator sizing, coloring, positioning, roundness, animation durations, form factor, etc
 
 **Features**
-Enable/disable fuzzy frame detection, click-to-focus, the hacky workaround for https://github.com/Hammerspoon/hammerspoon/issues/2400, or – coming soon – _window titles_.
-The ability to toggle features on/off means that you won't have to put up with bugs in a feature that you don't even use ;-)
+
+Enable/disable fuzzy frame detection, click-to-focus, or the hacky workaround for [a troublesome Hammerspoon bug](https://github.com/Hammerspoon/hammerspoon/issues/2400). The ability to enable/disable features will be especially useful for upcoming features such as [displaying window titles during switching](https://github.com/AdamWagner/stackline/issues/38).
+
+The main benefit is that you won't have to put up with bugs in a feature that you don't even use ;-)
 
 **Paths**
-An easier way to specify paths to binaries & scripts without mucking around in the `stackline` source.
+
+An easier way to specify paths to binaries & scripts without mucking around in the Stackline source.
 
 ---
 
@@ -72,9 +76,10 @@ All config fields support  `get(key)`, `set(key, val)`, and `getOrSet(key, [val]
 In addition, boolean fields support `toggle()`
 
 ```sh
+# Toggle with the hs cli
 hs -c "stackline.config:toggle('appearance.showIcons')"
 
-# to toggle with ipc port, prepend the settings path with 'toggle_'
+# … or the ipc port (which requires prepending the settings path with 'toggle_'; I realize this is a bit odd)
 echo ":toggle_appearance.showIcons:3` | hs -m stackline-config
 ```
 
