@@ -1,4 +1,4 @@
-[[#.wiki|#]] Installing stackline
+# Installing stackline
 
 1. Clone the repo into ~/.hammerspoon/stackline
 2. Install the hammerspoon cli tool
