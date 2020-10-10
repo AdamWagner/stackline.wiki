@@ -1,15 +1,15 @@
-## On deck
+## Up next
 
-- #22: Multi-monitor support
-- #23: Conform to "spoon" API for one-step installation & configuration
+Refactoring for testability & adding unit tests
+See #26
+
+## v0.1.60
+
+- #33 Improved configuration
+- #22 Multi-monitor support
+- #23 Conform to "spoon" API for one-step installation & configuration
 - #24 Integrate dynamic indicator color feature into refactored Window class
 - #19 Click on indicator to activate target window (like tabs)
-
-
-### Backlog
-
-- #11 When a stack that has "zoom-parent": 1 occludes another stack, the occluded stack's indicators shouldn't be displayed
-- #10 Configurable + automatic indicator position relative to stack
 
 ---
 
@@ -70,5 +70,11 @@ The initial proof of concept. Hammerspoon invokes `yabai -m query`, ingests the 
 
 ---
 
-**[Next: Dev diary →](https://github.com/AdamWagner/stackline/wiki/Dev-diary)**
 
+### Backlog
+
+- #11 When a stack that has "zoom-parent": 1 occludes another stack, the occluded stack's indicators shouldn't be displayed
+- #10 Configurable + automatic indicator position relative to stack
+
+
+**[See also: Dev diary →](https://github.com/AdamWagner/stackline/wiki/Dev-diary)**
