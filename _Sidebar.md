@@ -29,7 +29,7 @@
 <summary><b>Usage & configuration</b></summary>
 
 - [How it works](https://github.com/AdamWagner/stackline/wiki/How-it-works)
-- [Stackline settings](https://github.com/AdamWagner/stackline/wiki/Settings)
+- [Configuring stackline](https://github.com/AdamWagner/stackline/wiki/Configuring-stackline)
 - [Keybindings](https://github.com/AdamWagner/stackline/wiki/Keybindings)
 
 </details>
