@@ -23,7 +23,10 @@ Alternatively, if you use `shkd`, you can bind a key combo to toggle icons `~/.s
 
 ```sh
 # if this doesn't work, try using the absolute path to the hammerspoon cli: /usr/local/bin/hs
-shift + alt - b :  echo ":toggle_icons:1" | hs -m stackline-config
+shift + alt - b :  hs -c 'stackline.config:toggle("appearance.showIcons")'
+
+# or if you prefer using the ipc port
+shift + alt - b :  echo ":toggle_appearance.showIcons:" | hs -m stackline-config
 ```
 ---
 
