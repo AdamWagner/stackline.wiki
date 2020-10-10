@@ -1,4 +1,9 @@
-Currently, the only externally available stackline action is the ability to toggle between indicator _icons_ and indicator _pills/blobs_. This section will be updated as features are added.
+Any `stackline` method may be called from the Hammerspoon console (or on your terminal via the `hs` cli or ipc port).
+
+Likewise, any `stackline` method can be bound to a key combo in your Hammerspoon config. Toggling of configuration options such as `appearance.showIcons` is an obvious use-case, but _any_ Stackline method may be bound to any key combo you wish.
+
+
+Let's take a closer look at the typical scenario: toggling between indicator _icons_ and indicator _pills/blobs_ with `cmd + alt + t`.
 
 ### Toggle indicator icons
 
