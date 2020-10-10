@@ -1,7 +1,7 @@
 ## Dependencies
 
-1. https://github.com/koekeishiya/yabai ([install guide](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)))
-2. https://github.com/Hammerspoon/hammerspoon ([getting started guide](https://www.hammerspoon.org/go/))
+1. https://github.com/koekeishiya/yabai (`brew install yabai`) ([install guide](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)))
+2. https://github.com/Hammerspoon/hammerspoon (`brew cask install hammerspoon`) ([getting started guide](https://www.hammerspoon.org/go/))
 3. https://github.com/stedolan/jq (`brew install jq`)
 
 ---
