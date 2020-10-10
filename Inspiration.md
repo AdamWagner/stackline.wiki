@@ -1,5 +1,16 @@
 ## Inspiration
 
+
+[rxi/lite](https://github.com/rxi/lite)
+
+Fantastically modular design. Lots to learn from this:
+
+    - https://github.com/rxi/lite/blob/master/data/core/init.lua
+    - https://github.com/rxi/lite/blob/master/data/core/object.lua
+    - https://github.com/rxi/lite/blob/master/data/core/common.lua
+    - https://github.com/rxi/lite/blob/master/data/core/view.lua
+    - https://github.com/rxi/lite/blob/master/data/core/config.lua
+
 [hhtwm/init.lua](https://github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
 
 Probably the best source of inspo, esp. the module.cache = {…} implementation. Note that it uses `hs._asm.undocumented.spaces`, though, and we'd like to avoid adding another dependency.

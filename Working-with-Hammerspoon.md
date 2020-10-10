@@ -1,3 +1,15 @@
+## Tired of wrapping test commands in `hs.inspect(…)`?
+
+There's an undocumented function to preproccess console input: `hs._consoleInputPreparser`
+
+You can set this to always wrap your input in `hs.inspect` with a custom depth:
+
+```lua
+hs._consoleInputPreparser = function(s) return 'hs.inspect('..s..', { depth = 2 } )' end
+hs._consoleInputPreparser = function(s) return 'u.toJson('..s..')' end
+```
+
+
 ## Working with async in Hammerspoon
 
 `hs.task` is async. There are 2 ways to deal with this:

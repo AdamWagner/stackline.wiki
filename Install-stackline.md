@@ -15,9 +15,10 @@ echo 'stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/ini
 
 Now your `~/.hammerspoon` directory should look like this:
 
-
 ```
-├── init.lua
+❯ tree ~/.hammerspoon
+
+├── init.lua                  ← This is your main Hammerspoon config file
 └── stackline
   ├── bin
   │   └── yabai-get-stack-idx
