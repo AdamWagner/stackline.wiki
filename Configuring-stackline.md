@@ -14,7 +14,7 @@ An easier way to specify paths to binaries & scripts without mucking around in t
 
 ---
 
-**Config validation & live-tweaking**
+## Config validation & live-tweaking*
 
 All config values can be edited while `stackline` is running (this should seem familiar from `yabai`).
 
@@ -42,7 +42,7 @@ Config fields are typed and validated on initialization and when live-set.
 
 ---
 
-**The default config**
+## The default config
 
 
 ```lua
