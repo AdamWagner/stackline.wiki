@@ -79,8 +79,10 @@ In addition, boolean fields support `toggle()`
 # Toggle with the hs cli
 hs -c "stackline.config:toggle('appearance.showIcons')"
 
-# … or the ipc port (which requires prepending the settings path with 'toggle_'; I realize this is a bit odd)
+# … or the ipc port
 echo ":toggle_appearance.showIcons:3` | hs -m stackline-config
+# Toggling via ipc port requires prepending the settings path with 'toggle_'
+# … I realize this is a bit odd
 ```
 
 You can get and set nested config fields via a dot-separated path, like this: `features.fzyFrameDetection.enabled`
