@@ -1,6 +1,43 @@
 ## Inspiration
 
 
+[luakit](https://github.com/luakit/luakit)
+
+    - `settings` supports `settings.register()` 
+    - built custom test runner, which actually seems kinda simple? Interesting that they maintain it in the same repo rather than a git submodule: [link](https://github.com/luakit/luakit/tree/develop/tests)
+
+
+[luarocks](https://github.com/luarocks/luarocks)
+
+    - [rockspec.lua](https://github.com/luarocks/luarocks/blob/master/src/luarocks/type/rockspec.lua) does schema validation.
+    - somewhat unique module metatable pattern: [results.lua](https://github.com/luarocks/luarocks/blob/master/src/luarocks/results.lua)
+
+
+[z.lua](https://github.com/skywind3000/z.lua/blob/master/z.lua)
+
+All one-file approach (2700 loc).
+
+[luacheck](https://github.com/mpeterv/luacheck)
+
+Especially the tests & [spec/helper.lua](https://github.com/mpeterv/luacheck/blob/master/spec/helper.lua)
+
+[lor](https://github.com/sumory/lor/tree/master/lib/lor/lib)
+
+a fast, minimalist web framework.
+Notable for design pattern used for `middleware` module.
+
+
+[lain](https://github.com/lcpz/lain)
+
+awesomewm component library.
+Notable for using `gears` (dependency injection) see [separators.lua](https://github.com/lcpz/lain/blob/master/util/separators.lua)
+
+[Jumper](https://github.com/Yonaba/Jumper)
+
+Notable for module design pattern. See [path.lua](https://github.com/Yonaba/Jumper/blob/master/jumper/core/path.lua)
+
+
+
 [rxi/lite](https://github.com/rxi/lite)
 
 Fantastically modular design. Lots to learn from this:

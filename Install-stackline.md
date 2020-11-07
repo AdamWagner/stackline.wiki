@@ -19,16 +19,19 @@ Now your `~/.hammerspoon` directory should look like this:
 └── stackline
   ├── bin
   │   └── yabai-get-stack-idx
-  ├── lib
-  │   ├── self.lua
-  │   └── utils.lua
-  └── stackline
-      ├── config.lua
-      ├── query.lua
-      ├── stack.lua
-      ├── stackline.lua
-      ├── stackmanager.lua
-      └── window.lua
+  ├── conf.lua
+  ├── stackline
+  │   ├── configmanager.lua
+  │   ├── query.lua
+  │   ├── stack.lua
+  │   ├── stackline.lua
+  │   ├── stackmanager.lua
+  │   └── window.lua
+  └── lib
+      ├── debug.lua
+      ├── json.lua
+      ├── utils.lua
+      └── valid.lua
 ```
 
 
