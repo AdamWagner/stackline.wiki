@@ -32,6 +32,7 @@ Now your `~/.hammerspoon` directory should look like this:
       ├── json.lua
       ├── utils.lua
       └── valid.lua
+      └── …
 ```
 
 
