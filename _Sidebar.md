@@ -37,7 +37,7 @@
 <details open>
 <summary><b>Contributing</b></summary>
 
-- [Working with lua](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua)
+- [Working with lua](https://github.com/AdamWagner/stackline/wiki/Working-with-lua)
 - [Working with Hammerspoon](https://github.com/AdamWagner/stackline/wiki/Working-with-Hammerspoon)
 - [How to submit a PR](https://github.com/AdamWagner/stackline/wiki/How-to-submit-a-PR)
 
