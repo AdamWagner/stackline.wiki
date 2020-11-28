@@ -85,7 +85,7 @@ Finally confirm that `hs` is now available by entering the following in your ter
 /usr/local/bin/hs
 ```
 
-If the of `which hs` is `/usr/local/bin/hs`, then the Hammerspoon cli is correctly instealled!
+If the of `which hs` is `/usr/local/bin/hs`, then the Hammerspoon cli is correctly installed!
 
 ---
 
