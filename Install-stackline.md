@@ -56,14 +56,36 @@ You can also [pass in a configuration table](https://github.com/AdamWagner/stack
 
 ## 2. Install the hammerspoon cli tool
 
-Open the hammerspoon console via the menu bar, type `hs.ipc.cliInstall()`, and hit return.
+1. Open the hammerspoon console via the menu bar
+2. Type `hs.ipc.cliInstall()` and hit return
 
-Confirm that `hs` is now available:
+
+<table>
+<tbody>
+<thead>
+ <th>First, open the hammerspoon console via the menu bar</th>
+ <th>Next, type `hs.ipc.cliInstall()` and hit return</th>
+</thead>
+  <tr>
+    <td>
+       <img src="https://user-images.githubusercontent.com/1683979/90970190-66513400-e4b6-11ea-9385-6e31571fd013.png"/>
+    </td>
+    <td>
+       <img src="https://user-images.githubusercontent.com/1683979/100527995-a3e7ec00-318c-11eb-8e4c-7451848aae31.png"/>
+    </td>
+  </tr>
+</tbody>
+</table>
+
+
+Finally confirm that `hs` is now available by entering the following in your terminal (shell):
 
 ```sh
 ❯ which hs
 /usr/local/bin/hs
 ```
+
+If the of `which hs` is `/usr/local/bin/hs`, then the Hammerspoon cli is correctly instealled!
 
 ---
 
