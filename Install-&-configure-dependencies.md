@@ -10,8 +10,9 @@ First, install `yabai`, `Hammerspoon`, and `jq`. More information about how to s
 
 ### Install the Hammerspoon cli tool
 
-1. Open the hammerspoon console via the menu bar
-2. Type `hs.ipc.cliInstall()` and hit return
+1. Ensure Hammerspoon is running
+2. Open the hammerspoon console via the menu bar
+3. Type `hs.ipc.cliInstall()` and hit return
 
 
 <table>
