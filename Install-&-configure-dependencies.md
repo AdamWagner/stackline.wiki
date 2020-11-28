@@ -1,8 +1,46 @@
 ## Dependencies
 
+First, install `yabai`, `Hammerspoon`, and `jq`. More information about how to set up each dependency can be found in the respective repository.
+
 1. https://github.com/koekeishiya/yabai (`brew install yabai`) ([install guide](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)))
 2. https://github.com/Hammerspoon/hammerspoon (`brew cask install hammerspoon`) ([getting started guide](https://www.hammerspoon.org/go/))
 3. https://github.com/stedolan/jq (`brew install jq`)
+
+---
+
+### Install the Hammerspoon cli tool
+
+1. Open the hammerspoon console via the menu bar
+2. Type `hs.ipc.cliInstall()` and hit return
+
+
+<table>
+<tbody>
+<thead>
+ <th>First, open the hammerspoon console via the menu bar</th>
+ <th>Next, type `hs.ipc.cliInstall()` and hit return</th>
+</thead>
+  <tr>
+    <td>
+       <img src="https://user-images.githubusercontent.com/1683979/90970190-66513400-e4b6-11ea-9385-6e31571fd013.png"/>
+    </td>
+    <td>
+       <img src="https://user-images.githubusercontent.com/1683979/100527995-a3e7ec00-318c-11eb-8e4c-7451848aae31.png"/>
+    </td>
+  </tr>
+</tbody>
+</table>
+
+
+Finally confirm that `hs` is now available by entering the following in your terminal (shell):
+
+```sh
+❯ which hs
+/usr/local/bin/hs
+```
+
+If the of `which hs` is `/usr/local/bin/hs`, then the Hammerspoon cli is correctly installed!
+
 
 ---
 
