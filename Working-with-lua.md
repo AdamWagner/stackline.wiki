@@ -1,9 +1,9 @@
 - [lua package manager](#install-luarocks)
+- [Get lua code completion in neovim](#setup-code-completion-in-neovim)
 
 ---
 
 ## install `luarocks`
-
 
 `luarocks` is the package manager for the Lua programming language. It is the easiest way to install each of the lua development tools described below.
 
@@ -13,7 +13,15 @@ brew install luarocks
 
 ---
 
-## setup lua language-server-protocol in neovim
+## setup lua code-completion in (neo)vim
+
+Language-server-protocol (LSP) enables content and library aware code completion in your editor.
+
+In VSCode, enabling LSP-powered code completion is as easy as installing an extension. Read on to see how to get the same experience in vim or neovim.
+
+**Install `lus-lsp` with `luarocks`**
+
+See [lua package manager](#install-luarocks) if you haven't installed `luarocks`.
 
 ```sh 
 luarocks install lua-lsp
@@ -23,11 +31,49 @@ Add this section to your `coc-settings.json`:
 
 ```json
 "languageserver": {
- "lua": { 
-    "command": "lua-lsp" , 
-    "filetypes": [ "lua" ],
-    "rootPatterns": [".git/", "init.lua"],
- },
+        "lua": {
+            "command": "YOUR-PATH-TO/lua-language-server/bin/macOS/lua-language-server",
+            "args": ["-E", "YOUR-PATH-TO/lua-language-server/main.lua"],
+            "filetypes": ["lua"],
+            "rootPatterns": [".git/"],
+            "settings": {
+                "Lua": {
+                    "workspace": {
+                        "library": {
+                            "YOUR-PATH-TO/hs-lsp-completion/build/stubs": true,
+                            "YOUR-PATH-TO/neovim/runtime/lua": true,
+                            "YOUR-PATH-TO/neovim/src/nvim/lua": true
+                        },
+                        "ignoreDir": [".cache"],
+                        "maxPreload": 2000,
+                        "preloadFileSize": 1000
+                    },
+                    "runtime": {
+                        "version": "5.4.0"
+                    },
+                    "diagnostics": {
+                        "enable": true,
+                        "disable": ["lowercase-global", "unused-local"],
+                        "globals": [
+                            "hs",
+                            "vim",
+                            "it",
+                            "describe",
+                            "setup",
+                            "teardown",
+                            "before_each",
+                            "after_each",
+                            "pending",
+                            "insulate"
+                        ]
+                    },
+                    "completion": {
+                        "keywordSnippet": "Disable"
+                    }
+                }
+            }
+        }
+
 },
 "diagnostic-languageserver.formatters": {
     "lua-format": {
@@ -36,6 +82,10 @@ Add this section to your `coc-settings.json`:
 
     }
 },
+"diagnostic-languageserver.formatFiletypes": {
+     "lua": "lua-format"
+},
+
 ```
 
 ---
