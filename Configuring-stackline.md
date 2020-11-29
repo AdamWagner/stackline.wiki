@@ -10,7 +10,7 @@ Customize indicator sizing, coloring, positioning, roundness, animation duration
 
 Enable/disable fuzzy frame detection, click-to-focus, or the hacky workaround for [a troublesome Hammerspoon bug](https://github.com/Hammerspoon/hammerspoon/issues/2400). The ability to enable/disable features will be especially useful for upcoming features such as [displaying window titles during switching](https://github.com/AdamWagner/stackline/issues/38).
 
-The main benefit is that you won't have to put up with bugs in a feature that you don't even use ;-) (see [#41](https://github.com/AdamWagner/stackline/issues/41#issuecomment-696870844))
+The main benefit is that you won't have to put up with bugs in a feature that you don't even use (see [#41](https://github.com/AdamWagner/stackline/issues/41#issuecomment-696870844)).
 
 **Paths**
 
