@@ -3,4 +3,4 @@ TODO
 
 ---
 
-**[Next: Uninstall →](https://github.com/AdamWagner/stackline/wiki/Uninstall)**
+**[Next: Configuring stackline →](https://github.com/AdamWagner/stackline/wiki/Configuring-stackline)**
