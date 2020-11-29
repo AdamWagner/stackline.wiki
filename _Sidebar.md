@@ -18,7 +18,7 @@
 <summary><b>Installation</b></summary>
 
 - [Installation overview](https://github.com/AdamWagner/stackline/wiki/Installation)
-  - [Install dependencies](https://github.com/AdamWagner/stackline/wiki/Install-dependencies)
+  - [Install dependencies](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)
   - [Install stackline](https://github.com/AdamWagner/stackline/wiki/Install-stackline)
 - [Staying up to date](https://github.com/AdamWagner/stackline/wiki/Updating-stackline)
 - [Uninstall](https://github.com/AdamWagner/stackline/wiki/Uninstall)

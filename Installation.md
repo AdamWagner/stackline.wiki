@@ -2,8 +2,8 @@
 
 Installing stackline is a two-step process.
 
-1. [Install stackline dependencies](install_stackline_dependencies.md)
-2. [Install stackline](install_stackline.md)
+1. [Install & configure stackline dependencies](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)
+2. [Install stackline](https://github.com/AdamWagner/stackline/wiki/Install-stackline)
 
 
 If you already have `jq`, `yabai`, `Hammerspoon`, and the `Hammerspoon CLI` installed, then you can skip reading the pages above and simply:
@@ -18,4 +18,4 @@ echo 'stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/ini
 
 ---
 
-**[Next: Install dependencies →](https://github.com/AdamWagner/stackline/wiki/Install-dependencies)**
+**[Next: Install dependencies →](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)**
