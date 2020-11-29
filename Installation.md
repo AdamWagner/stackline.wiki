@@ -2,7 +2,7 @@
 
 Installing stackline is a two-step process.
 
-1. [Install & configure stackline dependencies](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)
+1. [Install & configure dependencies](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)
 2. [Install stackline](https://github.com/AdamWagner/stackline/wiki/Install-stackline)
 
 
