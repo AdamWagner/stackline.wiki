@@ -1,5 +1,7 @@
-- [lua package manager](#install-luarocks)
-- [Get lua code completion in neovim](#setup-code-completion-in-neovim)
+**Contents**
+1. [lua package manager](#install-luarocks)
+2. [Get lua code completion in neovim](#setup-lua-code-completion-in-neovim)
+3. 
 
 ---
 
@@ -87,6 +89,16 @@ Add this section to your `coc-settings.json`:
 },
 
 ```
+---
+
+## Setup code completion specifically for Hammerspoon modules
+
+Follow the [instructions here](https://github.com/Hammerspoon/hammerspoon/pull/2530).
+
+>I've created a python script that uses build/docs.json to generate Hammerspoon API stubs using EmmyLua annotations
+These kinds of annotations are supported by the following lsp servers:
+
+![hammerspoon-annotations](https://user-images.githubusercontent.com/1683979/100530377-2d57e800-31a6-11eb-8770-0eb035608ee7.png)
 
 ---
 
