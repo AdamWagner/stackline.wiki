@@ -18,4 +18,4 @@ echo 'stackline = require "stackline.stackline.stackline"' >> ~/.hammerspoon/ini
 
 ---
 
-**[Next: Install dependencies →](https://github.com/AdamWagner/stackline/wiki/Install-dependencies)**
+**[Next: Install dependencies →](https://github.com/AdamWagner/stackline/wiki/Install-&-configure-dependencies)**
