@@ -115,36 +115,22 @@ luarocks install luacheck
 
 ```lua
 -- vim:set ft=lua:
-stds.hs = {
-    globals = {
-        hs = {other_fields = true},
-        spoon = {other_fields = true},
-        vim = {other_fields = true},
-    },
-}
+
+globals = {'hs', 'vim', 'nvim'}
 
 exclude_files = {"/Users/adamwagner/.luacheckrc"}
 
-std = 'max+hs'
 allow_defined = true
-
-globals = {"hs", "rawrequire"}
 
 ignore = {
     "113",
-    "211/_.*", -- unused local var, except when prefixed with  "_"
-    "212/_.*", -- unused argument, except when prefixed with  "_"
-    "213/_.*", -- unused var in loop, except when prefixed with "_"
-    "212/self", -- ignore self
+    "211/_.*",  -- unused local var, except when prefixed with  "_"
+    "212/_.*",  -- unused argument, except when prefixed with  "_"
+    "212/self", -- unused argument 'self'
+    "213/_.*",  -- unused var in loop, except when prefixed with "_"
     "631",
     "614",
 }
-
--- "423", -- Shadowing a loop variable
--- "211", -- Unused local variable
--- "212", -- Unused argument
--- "213", -- Unused loop variable
-
 ```
 
 **`.luacheckrc` inspiration**:
