@@ -1,6 +1,6 @@
 The stackline config file is a plain lua file. The default configuration is loaded from `stackline/conf.lua`.
 
-`conf.lua has 3 sections:
+`conf.lua` has 3 sections:
 
 **Appearance**
 
