@@ -1,4 +1,4 @@
-- [lua package manager](#install-`luarocks`)
+- [lua package manager](#install-luarocks)
 
 ---
 
