@@ -1,3 +1,7 @@
+- [lua package manager](#install-`luarocks`)
+
+---
+
 ## install `luarocks`
 
 
@@ -9,7 +13,7 @@ brew install luarocks
 
 ---
 
-## Lua lsp in vim
+## setup lua language-server-protocol in neovim
 
 ```sh 
 luarocks install lua-lsp
