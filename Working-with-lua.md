@@ -1,7 +1,7 @@
 **Contents**
 1. [lua package manager](#install-luarocks)
 2. [Get lua code completion in neovim](#setup-lua-code-completion-in-neovim)
-3. 
+3. [Get code completion & documentation for Hammerspoon fields and methods](#setup-code-completion-specifically-for-hammerspoon-modules)
 
 ---
 
