@@ -1,7 +1,21 @@
 **Contents**
-1. [lua package manager](#install-luarocks)
+1. [Manage lua packages with `luarocks`](#install-luarocks)
 2. [Get lua code completion in neovim](#setup-lua-code-completion-in-neovim)
 3. [Get code completion & documentation for Hammerspoon fields and methods](#setup-code-completion-specifically-for-hammerspoon-modules)
+4. [Lint with `luacheck`](#linting-with-luacheck)
+5. [Autoformat lua with `lua-formatter`](#lua-formatter)
+6. [Run and evaluate tests with `busted` & `luacov`](#setup-busted-&luacov)
+
+**Install everything all at once**
+
+```sh
+brew install luarocks
+luarocks install lua-lsp
+luarocks install luacheck
+luarocks install luaformatter
+luarocks install busted
+luarocks install luacov
+```
 
 ---
 
@@ -23,7 +37,7 @@ In VSCode, enabling LSP-powered code completion is as easy as installing an exte
 
 **Install `lus-lsp` with `luarocks`**
 
-See [lua package manager](#install-luarocks) if you haven't installed `luarocks`.
+We'll assume you're using [coc.nvim](https://github.com/neoclide/coc.nvim) for autocompletion (until `neovim` releases native LSP, that is). Also, see [lua package manager](#install-luarocks) if you haven't installed `luarocks`.
 
 ```sh 
 luarocks install lua-lsp
@@ -77,18 +91,8 @@ Add this section to your `coc-settings.json`:
         }
 
 },
-"diagnostic-languageserver.formatters": {
-    "lua-format": {
-        "command": "lua-format",
-        "args": ["-c", "~/.config/luaformatter/config.yaml"]
-
-    }
-},
-"diagnostic-languageserver.formatFiletypes": {
-     "lua": "lua-format"
-},
-
 ```
+
 ---
 
 ## Setup code completion specifically for Hammerspoon modules
@@ -140,7 +144,7 @@ ignore = {
 - https://github.com/Hugheth/shed-wars/blob/2eeff7353806226b48fed7eef11e3d3ea466417c/.luacheckrc                                                                   
 
 
-### Config `lua-lsp` and `luacheck` for `coc.nvim`:
+**Config `lua-lsp` and `luacheck` for `coc.nvim`:**
 
 Add this section to your `coc-settings.json`:
 
@@ -161,60 +165,21 @@ luarocks install luaformatter
 Add this section to your `coc-settings.json`:
 
 ```json
+"diagnostic-languageserver.formatters": {
+    "lua-format": {
+        "command": "lua-format",
+        "args": ["-c", "~/.config/luaformatter/config.yaml"]
+
+    }
+},
 "diagnostic-languageserver.formatFiletypes": {
-    "lua": "lua-format"
+     "lua": "lua-format"
 },
 ```
 
----
+## Run and evaluate tests with `busted` and `luacov`
 
-## Debugging lua
-
-_note_: I haven't set this up yet, so can't vouch for it.
-
-[renatomaia/loop-debugging](https://github.com/renatomaia/loop-debugging)
-
->LOOP classes of debugging utilities for Lua.
-
-
-[debugger.lua](https://github.com/slembcke/debugger.lua)
-
->A simple, embedabble CLI debugger for Lua.
-
----
-
-## Lua libraries & utilities
-
-Lua's stdlib is very thin, to say the least. Many common operations and patterns will require you to either find a library or write your own. The upside is a sort of _charm_ that is earned by rolling your own low-level utils. Or, at minimum, researching available libraries and deciding which is best.
-
----
-
-### Caching & queing in lua
-
-[pyericz/LuaWorkQueue](https://github.com/pyericz/LuaWorkQueue/tree/master/src)
-
->A work queue implementation written in Lua.
-
-[darkwark/queue-lua](https://github.com/darkwark/queue-lua)
-
->Queue implementation for Lua and PICO-8 Newer (2020)
-
-[hewenning/Lua-Container](https://github.com/hewenning/Lua-Container/blob/master/Container.lua)
-
->🌏 Implement various containers, stack, queue, priority queue, heap, A\* algorithms, etc. through Lua.
-
-[KurtLoeffler/Lua_CachePool](https://github.com/KurtLoeffler/Lua_CachePool)
-
->A lua library for creating pools of cached objects.
-
----
-
-### Functional utility belt
-
-[Yonaba/Moses](https://github.com/Yonaba/Moses) is clearly the leading functional utility library for lua. I chose _not_ to use `Moses` in stackline due to it's multi-file architecture. It's meant to be installed with `luarocks`, which increases installation complexity. Setting that aside, browsing the `Moses` sourcecode is generally instructive.
-
----
-
-**[Next: Working with Hammerspoon →](https://github.com/AdamWagner/stackline/wiki/Working-with-Hammerspoon)**
-
-
+```sh
+luarocks install busted
+luarocks install luacov
+```
