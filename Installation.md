@@ -2,7 +2,7 @@
 
 Installing stackline is a two-step process.
 
-1. [Install stackline dependencies](install_stackline_dependencies.md)
+1. [Install & configure stackline dependencies](Install-&-configure-dependencies.md)
 2. [Install stackline](install_stackline.md)
 
 
