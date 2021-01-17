@@ -58,18 +58,12 @@ Values that you set in this table will override Stackline's default config. Note
 
 ## Config validation & live-tweaking
 
-All config values can be edited while `stackline` is running (this should seem familiar from `yabai`).
+All config values can be edited while `stackline` is running (similarly to `yabai`).
 
-Values  can be set using the `hs` cli tool:
+Values can be set using the `hs` cli tool:
 
 ```sh
 hs -c "stackline.config:set('appearance.radius', 3)"
-```
-
-… or the ipc port:
-
-```sh
-echo ":appearance.radius:3` | hs -m stackline-config
 ```
 
 All config fields support  `get(key)`, `set(key, val)`, and `getOrSet(key, [val])`. 
@@ -77,19 +71,15 @@ All config fields support  `get(key)`, `set(key, val)`, and `getOrSet(key, [val]
 In addition, boolean fields support `toggle()`
 
 ```sh
-# Toggle with the hs cli
+# Toggle boolean values with the hs cli
 hs -c "stackline.config:toggle('appearance.showIcons')"
-
-# … or the ipc port
-echo ":toggle_appearance.showIcons:3` | hs -m stackline-config
-# Toggling via ipc port requires prepending the settings path with 'toggle_'
-# … I realize this is a bit odd
 ```
 
-You can get and set nested config fields via a dot-separated path, like this: `features.fzyFrameDetection.enabled`
+You can get and set nested config fields by passing a dot-separated string path, like this: `features.fzyFrameDetection.enabled`
 
-Config fields are typed and validated on initialization and when live-set. 
-`stackline` will notify you If you can't remember the exact path to a config variable:
+Config fields validated when `stackline` initializes and when config values are set live.
+
+If a provided settings path does not exist, `stackline` will find the most similar setting that _does_ exist and notify you:
 
 ![image](https://user-images.githubusercontent.com/1683979/95018114-68102a80-0612-11eb-9546-9ab3f44622a5.png)
 

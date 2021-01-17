@@ -12,6 +12,7 @@
 brew install luarocks
 luarocks install lua-lsp
 luarocks install luacheck
+luarocks install argcheck
 luarocks install luaformatter
 luarocks install busted
 luarocks install luacov
@@ -20,6 +21,9 @@ luarocks install luacov
 ---
 
 ## install `luarocks`
+
+`luarocks` is the package manager for the Lua programming language. It is the easiest way to install each of the lua development tools described below.
+
 
 `luarocks` is the package manager for the Lua programming language. It is the easiest way to install each of the lua development tools described below.
 
@@ -152,6 +156,53 @@ Add this section to your `coc-settings.json`:
 "diagnostic-languageserver.filetypes": {
     "lua": "luacheck"
 },
+```
+
+
+## Check argument types with `argcheck`
+
+[Link to argcheck Github repo](https://github.com/geoffleyland/argcheck).
+**WARNING:** Not available for lua 5.4 :( 
+
+Install with `luarocks install argcheck`.
+
+Run it from the commandline on sourcecode like this:
+
+```sh
+lua -largcheck file.lua
+```
+
+Argument specifications are parsed from comments near the function declaration in the code.
+
+These can be quite simple comments:
+
+```lua
+-- string
+-- number
+function printn(s, n)
+  for i = 1, n do print(s) end
+end
+
+printn(10, "hello")
+
+$ lua -largcheck test/simple.lua 
+lua: test/simple.lua:7: bad argument #1 to 'printn' (string expected, got number '10')
+```
+
+Or LuaDoc-like comments:
+
+```lua
+--- prints the string s n times
+-- @tparam number n how many times to print the string
+-- @tparam string s the string to print
+function printn(s, n)
+  for i = 1, n do print(s) end
+end
+
+printn(10, "hello")
+
+$ lua -largcheck test/ldoc.lua 
+lua: test/ldoc.lua:8: bad argument #1 to 'printn' (string expected, got number '10')
 ```
 
 ---

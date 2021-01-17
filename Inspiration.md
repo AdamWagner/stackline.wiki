@@ -139,7 +139,6 @@ Notable for module design pattern. See [path.lua](https://github.com/Yonaba/Jump
 
 
 [rxi/lite](https://github.com/rxi/lite)
-
 Fantastically modular design. Lots to learn from this:
 
     - https://github.com/rxi/lite/blob/master/data/core/init.lua
@@ -148,17 +147,16 @@ Fantastically modular design. Lots to learn from this:
     - https://github.com/rxi/lite/blob/master/data/core/view.lua
     - https://github.com/rxi/lite/blob/master/data/core/config.lua
 
-[hhtwm/init.lua](https://github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
 
+[hhtwm/init.lua](https://github.com/szymonkaliski/hhtwm/blob/master/hhtwm/init.lua)
 Probably the best source of inspo, esp. the module.cache = {…} implementation. Note that it uses `hs._asm.undocumented.spaces`, though, and we'd like to avoid adding another dependency.
 
-[megalithic/window.lua](https://github.com/megalithic/dotfiles/blob/master/hammerspoon/hammerspoon.symlink/ext/window.lua)
 
+[megalithic/window.lua](https://github.com/megalithic/dotfiles/blob/master/hammerspoon/hammerspoon.symlink/ext/window.lua)
  - [/utils/wm/window-handlers.lua](https://github.com/megalithic/dotfiles/blob/master/hammerspoon/hammerspoon.symlink/utils/wm/window-handlers.lua)
  - [/utils/wm/init.lua](https://github.com/megalithic/dotfiles/blob/master/hammerspoon/hammerspoon.symlink/utils/wm/init.lua)
 
 [window_set.lua](https://github.com/macrael/panes/blob/master/Panes.spoon/window_set.lua)
-
 Seems similar to what stackline is doing, but it didn't run w/ SpoonInstall so I haven't used it yet
 
 See how they manage window indicators:
@@ -168,7 +166,6 @@ See how they manage window indicators:
 - [window.lua#L249](https://github.com/xcv58/Hammerspoon-xcv58/blob/master/hammerspoon/window.lua#L249)
 
 **Others**
-
 - [draw_border.lua](https://github.com/lanlan47879/dotfiles/blob/master/hammerspoon/config/draw_border.lua): Simple script to draw border on active window
 - [status-display.lua](https://github.com/andweeb/ki/blob/master/src/status-display.lua): Ki status-display. He clears canvas elements *in the draw method*! This might work well, esp.  for updating.
 - [Indicator_KE.lua](https://github.com/spring-haru/.hammerspoon/blob/master/Indicator_KE.lua): Another project, Indicator_KE.lua, does the same thing.
@@ -181,8 +178,8 @@ See how they manage window indicators:
 - [colorboard.lua](https://github.com/CommandPost/CommandPost/blob/develop/src/plugins/finalcutpro/touchbar/widgets/colorboard.lua): CommandPost Colorboard The opposite of above, this is *complicated*!  Lots of state management, but not sure how applicable it is for stackline.
 - [statuslets.lua](https://github.com/cmsj/hammerspoon-config/blob/master/statuslets.lua): statuslets
 
-## Testing inspiration
 
+## Testing inspiration
 Super sophisticated helpers: fixture loader, default before/after funcs, stubbing, etc.
 
 Huge, well-organized spec folder:
@@ -196,8 +193,6 @@ Huge, well-organized spec folder:
        https://github.com/kevbrain/apicastsix/blob/master/spec/mapping_rules_matcher_spec.lua
        https://github.com/kevbrain/apicastsix/blob/master/spec/configuration_store_spec.lua
 
-
-### busted output handlers
 
 
 
