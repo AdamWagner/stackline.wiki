@@ -1,6 +1,3 @@
-# Researching lua OOP / class libraries
-
-
 ## Helpful reference libs
 
   - mode:       https://github.com/arrowresearch/mode/blob/master/lua/mode/util.lua#L9
