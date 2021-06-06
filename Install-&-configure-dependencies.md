@@ -12,7 +12,12 @@ First, install `yabai`, `Hammerspoon`. More information about how to set up each
 1. Ensure Hammerspoon is running
 2. Open the hammerspoon console via the menu bar
 3. Type `hs.ipc.cliInstall()` and hit return
+4. Confirm that `hs` is now available by entering the following in your terminal (shell):
 
+```sh
+❯ which hs
+/usr/local/bin/hs
+```
 
 <table>
 <tbody>
@@ -30,16 +35,6 @@ First, install `yabai`, `Hammerspoon`. More information about how to set up each
   </tr>
 </tbody>
 </table>
-
-
-Finally confirm that `hs` is now available by entering the following in your terminal (shell):
-
-```sh
-❯ which hs
-/usr/local/bin/hs
-```
-
-If the of `which hs` is `/usr/local/bin/hs`, then the Hammerspoon cli is correctly installed!
 
 
 ---
