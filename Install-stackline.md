@@ -12,8 +12,6 @@ Now your `~/.hammerspoon` directory should look like this:
 
 ├── init.lua                  ← This is your main Hammerspoon config file
 └── stackline
-  ├── bin
-  │   └── yabai-get-stack-idx
   ├── conf.lua
   ├── stackline
   │   ├── configmanager.lua
@@ -23,11 +21,8 @@ Now your `~/.hammerspoon` directory should look like this:
   │   ├── stackmanager.lua
   │   └── window.lua
   └── lib
-      ├── debug.lua
-      ├── json.lua
       ├── utils.lua
       └── valid.lua
-      └── …
 ```
 
 ---
