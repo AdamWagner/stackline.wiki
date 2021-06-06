@@ -16,7 +16,7 @@ rm -rf ~/.hammerspoon/stackline
 The second and final step is to delete the line below from your `init.lua` file. Also remove any stackline keybindings or configuration you may have added.
 
 ```lua
-local stackline = require "stackline.stackline.stackline"
+local stackline = require "stackline"
 ```
 
 That's it! Easy!
