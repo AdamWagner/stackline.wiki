@@ -5,13 +5,13 @@ See [#26](https://github.com/AdamWagner/stackline/issues/26)
 
 ## v0.1.61
 
-- #68: Fix: Icons don't change when toggling showIcons
-- Fix: Failure to parse json output from `yabai` that contains `inf` values (might fix #46)
-- Removed external dependency on `jq`
-- Removed shell script used to call out to `yabai`
-- Replaced third-party json library with `hs.json`
-- Refactor unnecessary object-orientation out of `stackline.query`
-- Cleanup `stackline.lib.utils`
+* Fixed: Icons don't change when toggling showIcons (#68)
+* Fixed: Failure to parse json output from yabai that contains inf values (might fix #46)
+* Removed external dependency on jq
+* Removed shell script used to call out to yabai
+* Replaced third-party json library with hs.json
+* Refactored unnecessary object-orientation out of stackline.query
+* Cleaned up stackline.lib.utils
 
 --
 
