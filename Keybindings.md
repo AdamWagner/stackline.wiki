@@ -27,5 +27,5 @@ shift + alt - b :  hs -c 'stackline.config:toggle("appearance.showIcons")'
 ```
 ---
 
-**[Next: Working with lua →](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua)**
+**[Next: Working with lua →](https://github.com/AdamWagner/stackline/wiki/Working-with-lua)**
 
