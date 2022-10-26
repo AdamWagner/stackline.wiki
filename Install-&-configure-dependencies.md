@@ -3,7 +3,7 @@
 First, install `yabai`, `Hammerspoon`. More information about how to set up each dependency can be found in the respective repository.
 
 1. https://github.com/koekeishiya/yabai (`brew install yabai`) ([install guide](https://github.com/koekeishiya/yabai/wiki/Installing-yabai-(latest-release)))
-2. https://github.com/Hammerspoon/hammerspoon (`brew cask install hammerspoon`) ([getting started guide](https://www.hammerspoon.org/go/))
+2. https://github.com/Hammerspoon/hammerspoon (`brew install --cask hammerspoon`) ([getting started guide](https://www.hammerspoon.org/go/))
 
 ---
 
