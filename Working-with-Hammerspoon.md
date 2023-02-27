@@ -38,7 +38,7 @@ Congrats! Now you know enough about Hammerspoon to setup Stackline. If you'd lik
 
 ## Hammerspoon's quirks & rough-edges
 
-`lua` is a unique language. It can be beautiful once you understand it, and perplexing if you don't (as I didn't when first working on Stackline). If, like me, you're not yet comfortable with `lua` [check out the 'Working with lua' page](https://github.com/AdamWagner/stackline/wiki/Workign-with-lua) for some quality-of-life tips before reading on.
+`lua` is a unique language. It can be beautiful once you understand it, and perplexing if you don't (as I didn't when first working on Stackline). If, like me, you're not yet comfortable with `lua` [check out the 'Working with lua' page](https://github.com/AdamWagner/stackline/wiki/Working-with-lua) for some quality-of-life tips before reading on.
 
 The sections below represent areas of Hammerpsoon that required research on my part. It's not an exhuastive list of tips for beginners, but it might save you some time.
 
