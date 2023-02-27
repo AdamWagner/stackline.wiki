@@ -10,7 +10,7 @@ Let's take a closer look at the typical scenario: toggling between indicator _ic
 To bind a key combo to toggle icons, add the following to your `~/.hammerspoon/init.lua` file, _after_ requiring the stackline module & assigning a local variable `stackline`:
 
 ```lua
-stackline = require "stackline.stackline.stackline" -- you should already have this line ;-)
+stackline = require "stackline" -- you should already have this line ;-)
 
 -- bind alt+ctrl+t to toggle stackline icons
 hs.hotkey.bind({'alt', 'ctrl'}, 't', function()
