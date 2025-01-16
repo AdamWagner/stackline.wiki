@@ -23,7 +23,7 @@ First, install `yabai`, `Hammerspoon`. More information about how to set up each
 <tbody>
 <thead>
  <th>First, open the hammerspoon console via the menu bar</th>
- <th>Next, type `hs.ipc.cliInstall()` and hit return</th>
+ <th>Next, type <code>hs.ipc.cliInstall()</code> and hit return</th>
 </thead>
   <tr>
     <td>
