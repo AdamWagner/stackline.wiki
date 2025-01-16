@@ -30,6 +30,7 @@ First, install `yabai`, `Hammerspoon`. More information about how to set up each
        <img src="https://user-images.githubusercontent.com/1683979/90970190-66513400-e4b6-11ea-9385-6e31571fd013.png"/>
     </td>
     <td>
+       On Apple Silicon use <code>hs.ipc.cliInstall("/opt/homebrew")</code> instead.
        <img src="https://user-images.githubusercontent.com/1683979/100527995-a3e7ec00-318c-11eb-8e4c-7451848aae31.png"/>
     </td>
   </tr>
